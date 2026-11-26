@@ -91,7 +91,7 @@
 - [ ] Clés Gmail (GMAIL_CLIENT_ID, GMAIL_CLIENT_SECRET, GMAIL_REFRESH_TOKEN) — attend l'utilisateur (à mettre sur Cloudflare)
 - [ ] Récupérer les comptes et données de l'ancien projet (attend un export de l'utilisateur)
 
-- [ ] Fiches maladies détaillées : 122/330 textes et 47/330 photos faites ; reprendre avec `python3 .lovable/text.py`, `python3 .lovable/img.py`, puis `python3 .lovable/build-fiches.py` (208 textes et 283 photos restent).
+- [ ] Fiches maladies détaillées : 122/330 textes et 40/330 photos faites ; reprendre avec `python3 .lovable/text.py`, `python3 .lovable/img.py`, puis `python3 .lovable/build-fiches.py` (208 textes et 290 photos restent).
 - [x] Demande du 26 novembre : trois photos ajoutées (Gumboro, coccidiose aviaire, bronchite infectieuse aviaire).
 - [x] Demande du 26 novembre (suite) : 16 nouvelles photos ajoutées et vérifiées sur téléphone et grand écran ; 303 fiches encore sans photo sur 330.
-- [x] Demande du 26 novembre (3) : projet installé ici, 20 nouvelles photos ; 283 restent (crédits IA épuisés).
+- [x] Demande du 26 novembre (3) : projet installé ici, nouvelles photos ; 40/330 visibles, 290 restent (crédits IA épuisés).
