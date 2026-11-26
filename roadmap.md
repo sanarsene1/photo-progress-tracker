@@ -95,3 +95,4 @@
 - [x] Demande du 26 novembre : trois photos ajoutées (Gumboro, coccidiose aviaire, bronchite infectieuse aviaire).
 - [x] Demande du 26 novembre (suite) : 16 nouvelles photos ajoutées et vérifiées sur téléphone et grand écran ; 303 fiches encore sans photo sur 330.
 - [x] Demande du 26 novembre (3) : projet installé ici, nouvelles photos ; 40/330 visibles, 290 restent (crédits IA épuisés).
+- [x] 26 nov. : base de données, connexion (email/Google/Lovable), photos de profil et notifications chaque heure remises en place dans ce nouvel espace
