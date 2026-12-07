@@ -49,6 +49,17 @@ function isH3SwallowedErrorBody(body: string): boolean {
 // twice and renders garbled.
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
+    const url = new URL(request.url);
+    // Self-hosted (Cloudflare) copies lack Lovable's /~oauth proxy: forward it to the Lovable host.
+    if (url.pathname.startsWith("/~oauth/") && !url.hostname.endsWith(".lovable.app")) {
+      const upstream = await fetch(
+        `https://snap-coverage-compass.lovable.app${url.pathname}${url.search}`,
+        { redirect: "manual", headers: { "x-forwarded-host": url.host } },
+      );
+      const loc = upstream.headers.get("location");
+      if (loc) return new Response(null, { status: 302, headers: { location: loc } });
+      return new Response(upstream.body, { status: upstream.status, headers: upstream.headers });
+    }
     try {
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);
