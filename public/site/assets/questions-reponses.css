@@ -1,0 +1,14 @@
+.home .faq-intro{padding:48px 0 32px;max-width:780px}
+.home .faq-intro h1{font-size:44px;line-height:1.15;margin:12px 0 20px;overflow-wrap:anywhere}
+.home .faq-intro p:not(.hk){font:400 17px/1.7 var(--font-home);color:var(--home-muted)}
+.home .faq-list{padding-bottom:64px;max-width:780px}
+.home .faq-list details{border-top:1px solid var(--home-border);padding:22px 0}
+.home .faq-list details:last-child{border-bottom:1px solid var(--home-border)}
+.home .faq-list summary{display:flex;align-items:center;justify-content:space-between;gap:20px;cursor:pointer;list-style:none;font:700 18px/1.5 var(--font-home);color:var(--home-foreground)}
+.home .faq-list summary::-webkit-details-marker{display:none}
+.home .faq-list summary::after{content:"+";flex:none;font-size:24px;color:var(--home-primary)}
+.home .faq-list details[open] summary::after{content:"−"}
+.home .faq-list details p{font:400 16px/1.8 var(--font-home);color:var(--home-muted);margin:16px 0 0}
+.home .faq-list a{color:var(--home-primary);text-decoration:underline;text-underline-offset:3px}
+.home .faq-list summary:focus-visible{outline:2px solid var(--home-primary);outline-offset:6px}
+@media(max-width:600px){.home .faq-intro{padding-top:28px}.home .faq-intro h1{font-size:32px}.home .faq-list summary{font-size:17px}}

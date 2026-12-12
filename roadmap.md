@@ -1,5 +1,12 @@
 # Roadmap
 
+## Suite du 12 décembre : visibilité Google
+- [ ] Adresses courtes pour les pages publiques, sans casser les anciennes adresses.
+- [ ] Questions-réponses VetoCare reliées aux pages du site.
+- [ ] Liens partageables entre fiches maladies, avec retour arrière fonctionnel.
+- [ ] Vérifier sur téléphone et ordinateur, puis enregistrer les modifications.
+- [ ] Mise en ligne sur l'hébergement externe : non prise en charge ici ; nécessite une publication par le propriétaire.
+
 - [x] Menu mobile : retirer « Animaux » du hamburger (déjà dans les icônes du bas)
 - [x] Menu mobile : ajouter un lien de compte dans le hamburger — libellé choisi par Jean : « Mon compte »
 - [x] Page « Mon compte » : créée avec connexion email, Google et Lovable, mot de passe oublié ; le lien du menu y mène

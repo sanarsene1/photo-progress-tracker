@@ -10,10 +10,19 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AProposRouteImport } from './routes/a-propos'
+import { Route as AnimauxRouteImport } from './routes/animaux'
+import { Route as ConditionsRouteImport } from './routes/conditions'
+import { Route as ConseilsRouteImport } from './routes/conseils'
 import { Route as CookiesRouteImport } from './routes/cookies'
 import { Route as DonRouteImport } from './routes/don'
 import { Route as EspaceVeterinaireRouteImport } from './routes/espace-veterinaire'
+import { Route as MaladiesRouteImport } from './routes/maladies'
+import { Route as MentionsLegalesRouteImport } from './routes/mentions-legales'
 import { Route as MonCompteRouteImport } from './routes/mon-compte'
+import { Route as PolitiqueConfidentialiteRouteImport } from './routes/politique-confidentialite'
+import { Route as QuestionsReponsesRouteImport } from './routes/questions-reponses'
+import { Route as QuizRouteImport } from './routes/quiz'
 import { Route as ApiPushSubscribeRouteImport } from './routes/api/push-subscribe'
 import { Route as ApiQuizSyncRouteImport } from './routes/api/quiz-sync'
 import { Route as FormationsIndexRouteImport } from './routes/formations.index'
@@ -23,6 +32,26 @@ import { Route as ApiPublicJobsPushTickRouteImport } from './routes/api/public/j
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AProposRoute = AProposRouteImport.update({
+  id: '/a-propos',
+  path: '/a-propos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AnimauxRoute = AnimauxRouteImport.update({
+  id: '/animaux',
+  path: '/animaux',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ConditionsRoute = ConditionsRouteImport.update({
+  id: '/conditions',
+  path: '/conditions',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ConseilsRoute = ConseilsRouteImport.update({
+  id: '/conseils',
+  path: '/conseils',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CookiesRoute = CookiesRouteImport.update({
@@ -40,9 +69,35 @@ const EspaceVeterinaireRoute = EspaceVeterinaireRouteImport.update({
   path: '/espace-veterinaire',
   getParentRoute: () => rootRouteImport,
 } as any)
+const MaladiesRoute = MaladiesRouteImport.update({
+  id: '/maladies',
+  path: '/maladies',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MentionsLegalesRoute = MentionsLegalesRouteImport.update({
+  id: '/mentions-legales',
+  path: '/mentions-legales',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const MonCompteRoute = MonCompteRouteImport.update({
   id: '/mon-compte',
   path: '/mon-compte',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PolitiqueConfidentialiteRoute =
+  PolitiqueConfidentialiteRouteImport.update({
+    id: '/politique-confidentialite',
+    path: '/politique-confidentialite',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const QuestionsReponsesRoute = QuestionsReponsesRouteImport.update({
+  id: '/questions-reponses',
+  path: '/questions-reponses',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const QuizRoute = QuizRouteImport.update({
+  id: '/quiz',
+  path: '/quiz',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ApiPushSubscribeRoute = ApiPushSubscribeRouteImport.update({
@@ -73,10 +128,19 @@ const ApiPublicJobsPushTickRoute = ApiPublicJobsPushTickRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/a-propos': typeof AProposRoute
+  '/animaux': typeof AnimauxRoute
+  '/conditions': typeof ConditionsRoute
+  '/conseils': typeof ConseilsRoute
   '/cookies': typeof CookiesRoute
   '/don': typeof DonRoute
   '/espace-veterinaire': typeof EspaceVeterinaireRoute
+  '/maladies': typeof MaladiesRoute
+  '/mentions-legales': typeof MentionsLegalesRoute
   '/mon-compte': typeof MonCompteRoute
+  '/politique-confidentialite': typeof PolitiqueConfidentialiteRoute
+  '/questions-reponses': typeof QuestionsReponsesRoute
+  '/quiz': typeof QuizRoute
   '/api/push-subscribe': typeof ApiPushSubscribeRoute
   '/api/quiz-sync': typeof ApiQuizSyncRoute
   '/formations/$courseId': typeof FormationsCourseIdRoute
@@ -85,10 +149,19 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/a-propos': typeof AProposRoute
+  '/animaux': typeof AnimauxRoute
+  '/conditions': typeof ConditionsRoute
+  '/conseils': typeof ConseilsRoute
   '/cookies': typeof CookiesRoute
   '/don': typeof DonRoute
   '/espace-veterinaire': typeof EspaceVeterinaireRoute
+  '/maladies': typeof MaladiesRoute
+  '/mentions-legales': typeof MentionsLegalesRoute
   '/mon-compte': typeof MonCompteRoute
+  '/politique-confidentialite': typeof PolitiqueConfidentialiteRoute
+  '/questions-reponses': typeof QuestionsReponsesRoute
+  '/quiz': typeof QuizRoute
   '/api/push-subscribe': typeof ApiPushSubscribeRoute
   '/api/quiz-sync': typeof ApiQuizSyncRoute
   '/formations/$courseId': typeof FormationsCourseIdRoute
@@ -98,10 +171,19 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/a-propos': typeof AProposRoute
+  '/animaux': typeof AnimauxRoute
+  '/conditions': typeof ConditionsRoute
+  '/conseils': typeof ConseilsRoute
   '/cookies': typeof CookiesRoute
   '/don': typeof DonRoute
   '/espace-veterinaire': typeof EspaceVeterinaireRoute
+  '/maladies': typeof MaladiesRoute
+  '/mentions-legales': typeof MentionsLegalesRoute
   '/mon-compte': typeof MonCompteRoute
+  '/politique-confidentialite': typeof PolitiqueConfidentialiteRoute
+  '/questions-reponses': typeof QuestionsReponsesRoute
+  '/quiz': typeof QuizRoute
   '/api/push-subscribe': typeof ApiPushSubscribeRoute
   '/api/quiz-sync': typeof ApiQuizSyncRoute
   '/formations/$courseId': typeof FormationsCourseIdRoute
@@ -112,10 +194,19 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/a-propos'
+    | '/animaux'
+    | '/conditions'
+    | '/conseils'
     | '/cookies'
     | '/don'
     | '/espace-veterinaire'
+    | '/maladies'
+    | '/mentions-legales'
     | '/mon-compte'
+    | '/politique-confidentialite'
+    | '/questions-reponses'
+    | '/quiz'
     | '/api/push-subscribe'
     | '/api/quiz-sync'
     | '/formations/$courseId'
@@ -124,10 +215,19 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/a-propos'
+    | '/animaux'
+    | '/conditions'
+    | '/conseils'
     | '/cookies'
     | '/don'
     | '/espace-veterinaire'
+    | '/maladies'
+    | '/mentions-legales'
     | '/mon-compte'
+    | '/politique-confidentialite'
+    | '/questions-reponses'
+    | '/quiz'
     | '/api/push-subscribe'
     | '/api/quiz-sync'
     | '/formations/$courseId'
@@ -136,10 +236,19 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/a-propos'
+    | '/animaux'
+    | '/conditions'
+    | '/conseils'
     | '/cookies'
     | '/don'
     | '/espace-veterinaire'
+    | '/maladies'
+    | '/mentions-legales'
     | '/mon-compte'
+    | '/politique-confidentialite'
+    | '/questions-reponses'
+    | '/quiz'
     | '/api/push-subscribe'
     | '/api/quiz-sync'
     | '/formations/$courseId'
@@ -149,10 +258,19 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AProposRoute: typeof AProposRoute
+  AnimauxRoute: typeof AnimauxRoute
+  ConditionsRoute: typeof ConditionsRoute
+  ConseilsRoute: typeof ConseilsRoute
   CookiesRoute: typeof CookiesRoute
   DonRoute: typeof DonRoute
   EspaceVeterinaireRoute: typeof EspaceVeterinaireRoute
+  MaladiesRoute: typeof MaladiesRoute
+  MentionsLegalesRoute: typeof MentionsLegalesRoute
   MonCompteRoute: typeof MonCompteRoute
+  PolitiqueConfidentialiteRoute: typeof PolitiqueConfidentialiteRoute
+  QuestionsReponsesRoute: typeof QuestionsReponsesRoute
+  QuizRoute: typeof QuizRoute
   ApiPushSubscribeRoute: typeof ApiPushSubscribeRoute
   ApiQuizSyncRoute: typeof ApiQuizSyncRoute
   FormationsCourseIdRoute: typeof FormationsCourseIdRoute
@@ -167,6 +285,34 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/a-propos': {
+      id: '/a-propos'
+      path: '/a-propos'
+      fullPath: '/a-propos'
+      preLoaderRoute: typeof AProposRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/animaux': {
+      id: '/animaux'
+      path: '/animaux'
+      fullPath: '/animaux'
+      preLoaderRoute: typeof AnimauxRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/conditions': {
+      id: '/conditions'
+      path: '/conditions'
+      fullPath: '/conditions'
+      preLoaderRoute: typeof ConditionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/conseils': {
+      id: '/conseils'
+      path: '/conseils'
+      fullPath: '/conseils'
+      preLoaderRoute: typeof ConseilsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/cookies': {
@@ -190,11 +336,46 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EspaceVeterinaireRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/maladies': {
+      id: '/maladies'
+      path: '/maladies'
+      fullPath: '/maladies'
+      preLoaderRoute: typeof MaladiesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/mentions-legales': {
+      id: '/mentions-legales'
+      path: '/mentions-legales'
+      fullPath: '/mentions-legales'
+      preLoaderRoute: typeof MentionsLegalesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/mon-compte': {
       id: '/mon-compte'
       path: '/mon-compte'
       fullPath: '/mon-compte'
       preLoaderRoute: typeof MonCompteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/politique-confidentialite': {
+      id: '/politique-confidentialite'
+      path: '/politique-confidentialite'
+      fullPath: '/politique-confidentialite'
+      preLoaderRoute: typeof PolitiqueConfidentialiteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/questions-reponses': {
+      id: '/questions-reponses'
+      path: '/questions-reponses'
+      fullPath: '/questions-reponses'
+      preLoaderRoute: typeof QuestionsReponsesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/quiz': {
+      id: '/quiz'
+      path: '/quiz'
+      fullPath: '/quiz'
+      preLoaderRoute: typeof QuizRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/push-subscribe': {
@@ -237,10 +418,19 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AProposRoute: AProposRoute,
+  AnimauxRoute: AnimauxRoute,
+  ConditionsRoute: ConditionsRoute,
+  ConseilsRoute: ConseilsRoute,
   CookiesRoute: CookiesRoute,
   DonRoute: DonRoute,
   EspaceVeterinaireRoute: EspaceVeterinaireRoute,
+  MaladiesRoute: MaladiesRoute,
+  MentionsLegalesRoute: MentionsLegalesRoute,
   MonCompteRoute: MonCompteRoute,
+  PolitiqueConfidentialiteRoute: PolitiqueConfidentialiteRoute,
+  QuestionsReponsesRoute: QuestionsReponsesRoute,
+  QuizRoute: QuizRoute,
   ApiPushSubscribeRoute: ApiPushSubscribeRoute,
   ApiQuizSyncRoute: ApiQuizSyncRoute,
   FormationsCourseIdRoute: FormationsCourseIdRoute,
